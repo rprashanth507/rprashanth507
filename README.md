@@ -102,4 +102,4 @@ Big data ETL pipeline using Hadoop and Spark.
 
 ---
 
-<p align="center"><em>"From raw pipelines to real insight."</em></p>
+<p align="center"><em>"From raw data to real insight."</em></p>
