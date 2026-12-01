@@ -1,6 +1,6 @@
 <!-- GitHub Profile README — Prashanth Reddy -->
 
-<h1 align="center">Hi, I'm Prashanth Reddy 👋</h1>
+<h1 align="center">Hi, I'm Prashanth Reddy </h1>
 
 <p align="center">
   <strong> Data & AI Engineer · Analytics</strong><br/>
