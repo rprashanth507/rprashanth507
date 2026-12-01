@@ -12,7 +12,7 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 Data Engineer with **3+ years of experience** building ETL pipelines, data models, and cloud data solutions across healthcare and financial services. Currently a **Data & AI Engineer at FBS Group**, building a retirement solutions platform on AWS, Temporal orchestration, with tenant-isolated PII storage.
 
@@ -20,7 +20,7 @@ Previously at **IQVIA**, where I led database operations supporting **$3M in rev
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Data Engineering**
 `SQL` `Python` `PySpark` `ETL` `Data Modeling` `Snowflake` `dbt` `Hadoop` `Apache Spark` `SSIS`
@@ -36,7 +36,7 @@ Previously at **IQVIA**, where I led database operations supporting **$3M in rev
 
 ---
 
-## 💼 Experience
+## Experience
 
 | Role | Company | Period |
 |---|---|---|
@@ -45,44 +45,44 @@ Previously at **IQVIA**, where I led database operations supporting **$3M in rev
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 📊 [Customer Churn Analysis — FleetPride](https://github.com/rprashanth507/Customer_Churn_Analysis)
+### [Customer Churn Analysis — FleetPride](https://github.com/rprashanth507/Customer_Churn_Analysis)
 > XGBoost · Power BI · Python · UTD Capstone
 
 Built an XGBoost churn model achieving **0.85 AUC-ROC** and an interactive Power BI dashboard to help FleetPride branch managers identify and prioritize at-risk accounts using transaction insights and targeted outreach lists.
 
 ---
 
-### 🔬 [Evaluating AI Creativity Through Gamification](https://tinyurl.com/3awc9t2w)
+### [Evaluating AI Creativity Through Gamification](https://tinyurl.com/3awc9t2w)
 > GPT-4 · Gemini 2.5 · Research
 
 Analyzed simulated Codenames gameplay from GPT-4 and Gemini 2.5 to evaluate LLM creativity and reasoning using performance metrics.
 
 ---
 
-### 📈 [Modeling for Analytics](https://github.com/rprashanth507/Modeling_For_Analytics)
+### [Modeling for Analytics](https://github.com/rprashanth507/Modeling_For_Analytics)
 Statistical and ML modeling for analytics — coursework projects from UT Dallas.
 
-### 💻 [Applied Machine Learning](https://github.com/rprashanth507/Applied-Machine-Learning-Project)
+### [Applied Machine Learning](https://github.com/rprashanth507/Applied-Machine-Learning-Project)
 Applied ML models and experiments — UT Dallas.
 
-### ⚡ [Big Data Project](https://github.com/rprashanth507/Big-Data-Project)
+### [Big Data Project](https://github.com/rprashanth507/Big-Data-Project)
 Big data ETL pipeline using Hadoop and Spark.
 
 ---
 
-## 🏆 Key Outcomes
+## Key Outcomes
 
-- ⚡ **60.5% pipeline runtime reduction** — SSIS → Hadoop migration (38h → 15h) at IQVIA
-- 💰 **$3M revenue** supported through database operations at IQVIA
-- 📦 **2 TB** of data processed via optimized SQL ETL pipelines
-- ⏱️ **30 min/run saved** through ETL workflow automation
-- 🎯 **0.85 AUC-ROC** on XGBoost churn model — UTD Capstone
+- **60.5% pipeline runtime reduction** — SSIS → Hadoop migration (38h → 15h) at IQVIA
+- **$3M revenue** supported through database operations at IQVIA
+- **2 TB** of data processed via optimized SQL ETL pipelines
+- **30 min/run saved** through ETL workflow automation
+- **0.85 AUC-ROC** on XGBoost churn model — UTD Capstone
 
 ---
 
-## 🎓 Education
+## Education
 
 | Degree | Institution | GPA | Year |
 |---|---|---|---|
@@ -93,7 +93,7 @@ Big data ETL pipeline using Hadoop and Spark.
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 - 📧 [rprashanth0012@gmail.com](mailto:rprashanth0012@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/prash012/)
